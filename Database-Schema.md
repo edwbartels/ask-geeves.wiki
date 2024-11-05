@@ -1,4 +1,4 @@
 # Database Schema:
 
-![image](https://github.com/user-attachments/assets/ca7638bd-23d4-4b3d-8e40-7aadb26aa03f)
+![image](https://github.com/user-attachments/assets/2c5162ef-03c2-4c2b-baa9-59f4a448dfa6)
 
