@@ -1,3 +1,7 @@
+
+![logo](https://github.com/user-attachments/assets/77625ddf-fba7-4fb2-93ff-45a9fc24df86)
+***
+
 # We made our version of www.stackoverflow.com and here is our feature list!
 
 ## Feature List
@@ -37,16 +41,17 @@
 3. 
 4.
 
-### Sixth Feature: Search
+### Bonus Feature 1: Search
 
 1. 
 2. 
 3. 
 4.
 
-### Seventh Feature: Votes
+### Bonus Feature 2: Votes
 
 1. 
 2. 
 3. 
 4. 
+***
