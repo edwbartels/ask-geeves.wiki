@@ -7,6 +7,8 @@ Python
 
 React
 
+Typscript
+
 ## Checkout Our Live Site here:
 
 
